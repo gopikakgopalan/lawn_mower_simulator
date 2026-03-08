@@ -1,0 +1,8 @@
+{
+    "lawn_info": {
+        "lawn_length": 3,
+        "lawn_breadth": 2,
+        "rocks_position": [[1,1], [0,1]]
+    },
+    "lawn_mower_path": ["DOWN", "DOWN", "RIGHT"]
+}
