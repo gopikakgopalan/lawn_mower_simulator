@@ -1,4 +1,6 @@
-Welcome to Robotic Lawn Mower Simulator. The idea of this simulator is to simulate the lawn mower based on the lawn information given to it which includes lawn dimensions, obstacles location and directions to follow for the mower.Lets get familiarized with the simulator in following sections
+Welcome to Robotic Lawn Mower Simulator. A containerised REST API that simulates a robotic lawn mower. Give it the lawn dimensions, the obstacle (rock) positions and a list of directions, and it reports how much grass was cut and whether the mower crashed.
+
+What this project demonstrates: a FastAPI REST service with Pydantic input validation, auto-generated Swagger docs, standard HTTP error codes (200 / 422 / 500), Docker packaging, unit tests, a scripted test client, and a GitHub Actions CI pipeline (flake8, mypy, pytest).Lets get familiarized with the simulator in following sections
 
 Table of Contents
 1. [Getting Started](#1-getting-started)
